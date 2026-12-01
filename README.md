@@ -1,49 +1,18 @@
-# Remix Web3 Blank Template
+# INSE 6615 Project
+The file policyWallet.sol is the solidity implementation of ... 
 
-Welcome to your new **Remix Web3 Blank Workspace**!
+From the report, these are the requirements we are testing 
+1. The primary signer has a maximum spending limit within a predetermined time. Ex: 24 hours 
+2. If the spending value is more than a maximum predetermined amount, then we need a secondary signer
+3. Transfers can only be done to trusted addresses 
+4. Trusted addressed can only be added or removed with both signers approval
+5. If the transaction is deemed ‘normal’ one signer is enough
+   
+For our testing purposes a normal transaction refers to a transaction that is under the maximum threshold, from a trusted address and within the time period limit.
 
-This workspace has been generated using the "Blank Template" option in Remix Web3. It starts with only minimal configuration files, giving you full control to build your project from scratch.
+| Test case number | Scenario | Expected Result |Actual Result|
+| --- | --- | --- |---|
+| Row 1, Cell 1 | Row 1, Cell 2 | Row 1, Cell 3 ||
+| Row 2, Cell 1 | Row 2, Cell 2 | Row 2, Cell 3 ||
 
----
-
-## What's Included?
-
-- **`remix.config.json`**: Default Remix Web3 workspace configuration.
-- **`.prettierrc.json`**: Basic Prettier formatting rules for code consistency.
-
-No contract files, folders, or sample code are included.
-
----
-
-## Getting Started
-
-1. **Create Files & Folders**
-
-   - Add new Solidity files, scripts, or folders as needed for your project.
-   - You can organize your workspace structure in any way you like.
-
-2. **Setup Project Settings** (Optional)
-
-   - Modify `remix.config.json` or add additional configuration files as your project grows.
-
-3. **Write & Compile Smart Contracts**
-
-   - Use the **Solidity Compiler** and **Deploy & Run Transactions** plugins (available in Remix Web3's left sidebar) to develop and test your contracts.
-
-4. **(Optional) Initialize Git**
-
-   - If you checked "Initialize as a Git repository" during workspace creation, you can start committing your code immediately.
-
----
-
-## Useful Resources
-
-- [Remix Web3 Documentation](https://remix-ide.readthedocs.io/)
-- [Solidity Language Documentation](https://docs.soliditylang.org/)
-
----
-
-Happy coding! 🚀 
-
-_Remix Web3 Team_
-
+Sequence to recreate testing:
