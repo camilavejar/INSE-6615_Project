@@ -14,11 +14,11 @@ For our testing purposes a normal transaction refers to a transaction that is un
 | Test case number | Scenario | Expected Result |Actual Result|
 | --- | --- | --- |---|
 | 1 | Low-value transfer to a trusted address within the limit | Succeeds with primary only |Pass|
-| 2 | Transfer exceeding the daily limit, Secondary approval not received | Stays pending |Pass|
+| 2 | Transfer exceeding the daily limit, Secondary approval not received | Transaction is pending |Pass|
 | 3 | Repeated small transfers exceeding the limit in total | Transaction is pending |Pass|
 | 4 | Transfers just before and after the window reset | Succeeds |Pass|
-| 5 | Transfer to an unapproved address | Stays pending |Pass|
-| 6 | High-value transfer without secondary approval | Stays pending |Pass|
+| 5 | Transfer to an unapproved address | Transaction is pending |Pass|
+| 6 | High-value transfer without secondary approval | Transaction is pending |Pass|
 | 7 | Transfer greater than maximum threshold with secondary approval | Succeeds |Pass|
 | 8 | Policy update with primary key only | Reverts |Pass|
 | 9 | Primary key adds the attacker's address to the allowlist list of trusted addresses |Reverts |Pass|
