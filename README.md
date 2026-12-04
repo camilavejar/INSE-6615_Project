@@ -20,8 +20,8 @@ For our testing purposes a normal transaction refers to a transaction that is un
 | 5 | Transfer to an unapproved address | Transaction is pending |Pass|
 | 6 | High-value transfer without secondary approval | Transaction is pending |Pass|
 | 7 | Transfer greater than maximum threshold with secondary approval | Succeeds |Pass|
-| 8 | Policy update with primary key only | Reverts |Pass|
-| 9 | Primary key adds the attacker's address to the allowlist list of trusted addresses |Reverts |Pass|
+| 8 | Primary signer is compromised and tries to update the maximum threshold by both proposing and confirming| Reverts |Pass|
+| 9 | Primary signer is compromised and tries to  propose and confirm an attacker address to add to allowlist list of trusted addresses |Reverts |Pass|
 |10 | Secondary signer tries to transfer alone | Reverts |Pass|
 
 **Setup and Sequence to recreate testing (With Actual results):** 
