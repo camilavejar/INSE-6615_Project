@@ -1,6 +1,5 @@
 # INSE 6615 Project
-The file policyWallet.sol is the solidity implementation of ... 
-TODO
+The file policyWallet.sol is the solidity implementation of the smart contract with policy based authorizations. 
 
 From the report, these are the requirements we are testing 
 1. The primary signer has a maximum spending limit within a predetermined time. Ex: 24 hours 
